@@ -1,0 +1,13 @@
+# Dependencias
+node_modules/
+
+# Variables de entorno
+.env
+.env.local
+
+# Archivos de compilación
+dist/
+build/
+
+# Logs
+npm-debug.log*
