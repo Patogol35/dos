@@ -8,7 +8,14 @@ import subprocess
 import os
 
 app = Flask(__name__)
-CORS(app, resources={r"/api/*": {"origins": os.getenv("CORS_ORIGINS", "http://localhost:5173").split(",")}})
+CORS(app, resources={
+    r"/api/*": {
+        "origins": [
+            "http://localhost:5173",
+            "https://uno2-orpin.vercel.app"
+        ]
+    }
+})
 
 BOOT_TIME = psutil.boot_time()
 
